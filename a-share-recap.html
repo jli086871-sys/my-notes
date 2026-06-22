@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股收盘日报 — 2026年5月29日</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif; background:#f5f7fa; color:#1a1a2e; padding:20px; }
+.container { max-width:900px; margin:0 auto; }
+.header { background:linear-gradient(135deg,#1a1a2e 0%,#16213e 100%); color:#fff; padding:24px 28px; border-radius:14px; margin-bottom:20px; }
+.header h1 { font-size:22px; font-weight:700; }
+.header .date { font-size:13px; color:#8899bb; margin-top:4px; }
+.header .tag { display:inline-block; background:#e94560; padding:4px 14px; border-radius:16px; font-size:12px; margin-top:8px; }
+.card { background:#fff; border-radius:12px; padding:16px 20px; margin-bottom:14px; box-shadow:0 1px 3px rgba(0,0,0,0.06); }
+.card-title { font-size:14px; font-weight:600; color:#667799; margin-bottom:12px; display:flex; align-items:center; gap:6px; }
+.grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.grid-4 { display:grid; grid-template-columns:1fr 1fr 1fr 1fr; gap:8px; }
+@media(max-width:600px){ .grid-2, .grid-4 { grid-template-columns:1fr 1fr; } }
+.index-box { text-align:center; padding:10px; background:#f8f9fc; border-radius:10px; }
+.index-name { font-size:11px; color:#8899bb; }
+.index-price { font-size:20px; font-weight:700; margin:2px 0; }
+.index-chg { font-size:13px; font-weight:500; }
+.up { color:#e74c3c; }
+.down { color:#27ae60; }
+table { width:100%; border-collapse:collapse; font-size:13px; }
+th { text-align:left; padding:6px 4px; color:#8899bb; font-weight:500; border-bottom:1px solid #eee; font-size:12px; }
+td { padding:6px 4px; border-bottom:1px solid #f5f5f5; }
+.bar-wrap { width:100%; height:6px; background:#f0f2f5; border-radius:3px; overflow:hidden; }
+.bar-up { height:100%; background:#e74c3c; border-radius:3px; }
+.bar-down { height:100%; background:#27ae60; border-radius:3px; }
+.flow-in { display:inline-block; background:#fee8e6; color:#e74c3c; padding:1px 8px; border-radius:8px; font-size:11px; font-weight:500; }
+.flow-out { display:inline-block; background:#e8f8f0; color:#27ae60; padding:1px 8px; border-radius:8px; font-size:11px; font-weight:500; }
+.section-sub { font-size:12px; color:#8899bb; margin-bottom:10px; }
+.insight { background:#f0f4ff; border-left:3px solid #4a7dff; border-radius:6px; padding:12px 16px; font-size:13px; line-height:1.7; color:#334; margin-top:10px; }
+.insight strong { color:#1a1a2e; }
+footer { text-align:center; padding:16px; color:#8899bb; font-size:11px; margin-top:12px; border-top:1px solid #eef; }
+.mini-stat { text-align:center; padding:6px 0; }
+.mini-stat .num { font-size:22px; font-weight:700; }
+.mini-stat .label { font-size:11px; color:#8899bb; margin-top:2px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <h1>📈 A股收盘日报</h1>
+  <div class="date">2026年5月29日（周五）· 5月收官日</div>
+  <span class="tag">高低切换 · 放量下跌</span>
+</div>
+
+<!-- 大盘指数 -->
+<div class="card">
+  <div class="card-title">📊 大盘指数</div>
+  <div class="grid-2">
+    <div class="index-box">
+      <div class="index-name">上证指数</div>
+      <div class="index-price">4,068.57</div>
+      <div class="index-chg down">-0.73%</div>
+    </div>
+    <div class="index-box">
+      <div class="index-name">深证成指</div>
+      <div class="index-price">15,575.13</div>
+      <div class="index-chg down">-1.81%</div>
+    </div>
+    <div class="index-box">
+      <div class="index-name">创业板指</div>
+      <div class="index-price">4,037.95</div>
+      <div class="index-chg down">-2.11%</div>
+    </div>
+    <div class="index-box">
+      <div class="index-name">科创50</div>
+      <div class="index-price">1,751.32</div>
+      <div class="index-chg down">-5.04%</div>
+    </div>
+  </div>
+</div>
+
+<!-- 市场概览 -->
+<div class="card">
+  <div class="card-title">📋 市场概览</div>
+  <div class="grid-4">
+    <div class="mini-stat"><div class="num" style="color:#1a1a2e">3.34万亿</div><div class="label">成交额</div></div>
+    <div class="mini-stat"><div class="num" style="color:#e74c3c">1,542</div><div class="label">上涨</div></div>
+    <div class="mini-stat"><div class="num" style="color:#27ae60">3,884</div><div class="label">下跌</div></div>
+    <div class="mini-stat"><div class="num" style="color:#e74c3c">67</div><div class="label">涨停</div></div>
+  </div>
+  <div style="font-size:13px;color:#667799;margin-top:8px;text-align:center;">
+    较前日放量约 3,535 亿 · 近3,900只个股下跌，赚钱效应极弱
+  </div>
+</div>
+
+<!-- 板块涨跌 -->
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+  <div class="card" style="margin-bottom:0;">
+    <div class="card-title">🔥 领涨板块</div>
+    <table>
+      <tr><th>板块</th><th style="text-align:right">涨跌幅</th><th>走势</th></tr>
+      <tr><td>食品饮料</td><td style="text-align:right" class="up">+3.02%</td><td><div class="bar-wrap"><div class="bar-up" style="width:82%"></div></div></td></tr>
+      <tr><td>商贸零售</td><td style="text-align:right" class="up">+1.84%</td><td><div class="bar-wrap"><div class="bar-up" style="width:50%"></div></div></td></tr>
+      <tr><td>煤炭</td><td style="text-align:right" class="up">+2.41%</td><td><div class="bar-wrap"><div class="bar-up" style="width:65%"></div></div></td></tr>
+      <tr><td>公用事业(电力)</td><td style="text-align:right" class="up">+2.34%</td><td><div class="bar-wrap"><div class="bar-up" style="width:63%"></div></div></td></tr>
+      <tr><td>银行</td><td style="text-align:right" class="up">+1.73%</td><td><div class="bar-wrap"><div class="bar-up" style="width:47%"></div></div></td></tr>
+    </table>
+  </div>
+  <div class="card" style="margin-bottom:0;">
+    <div class="card-title">❄️ 领跌板块</div>
+    <table>
+      <tr><th>板块</th><th style="text-align:right">涨跌幅</th><th>走势</th></tr>
+      <tr><td>半导体</td><td style="text-align:right" class="down">-7.55%</td><td><div class="bar-wrap"><div class="bar-down" style="width:100%"></div></div></td></tr>
+      <tr><td>国防军工</td><td style="text-align:right" class="down">-4.79%</td><td><div class="bar-wrap"><div class="bar-down" style="width:63%"></div></div></td></tr>
+      <tr><td>电子</td><td style="text-align:right" class="down">-4.44%</td><td><div class="bar-wrap"><div class="bar-down" style="width:59%"></div></div></td></tr>
+      <tr><td>机械设备</td><td style="text-align:right" class="down">-3.79%</td><td><div class="bar-wrap"><div class="bar-down" style="width:50%"></div></div></td></tr>
+      <tr><td>计算机</td><td style="text-align:right" class="down">-3.61%</td><td><div class="bar-wrap"><div class="bar-down" style="width:48%"></div></div></td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- 资金流向 -->
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:14px;">
+  <div class="card" style="margin-bottom:0;">
+    <div class="card-title">💰 主力资金流入 TOP3</div>
+    <table>
+      <tr><th>板块</th><th style="text-align:right">净流入</th></tr>
+      <tr><td>公用事业(电力)</td><td style="text-align:right" class="up"><strong>+54.03亿</strong></td></tr>
+      <tr><td>食品饮料</td><td style="text-align:right" class="up">+26.98亿</td></tr>
+      <tr><td>商贸零售</td><td style="text-align:right" class="up">+24.60亿</td></tr>
+    </table>
+  </div>
+  <div class="card" style="margin-bottom:0;">
+    <div class="card-title">💰 主力资金流出 TOP3</div>
+    <table>
+      <tr><th>板块</th><th style="text-align:right">净流出</th></tr>
+      <tr><td>电子</td><td style="text-align:right" class="down"><strong>-618.59亿</strong></td></tr>
+      <tr><td>电力设备</td><td style="text-align:right" class="down">-136.21亿</td></tr>
+      <tr><td>机械设备</td><td style="text-align:right" class="down">-134.61亿</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- 北向资金 & 龙虎榜 -->
+<div class="card" style="margin-top:14px;">
+  <div class="card-title">🌐 北向资金 & 龙虎榜亮点</div>
+  <div style="font-size:13px; line-height:1.9;">
+    <div><span style="color:#667799;">北向总成交：</span>4,734亿（占两市14.26%）</div>
+    <div><span style="color:#667799;">净买入居前：</span><span class="flow-in">华天科技 +8.52亿</span> <span class="flow-in">黄河旋风 +4.71亿</span> <span class="flow-in">四方达 +3.84亿</span></div>
+    <div><span style="color:#667799;">深股通成交王：</span>宁德时代 97.55亿 +2.00%</div>
+    <div><span style="color:#667799;">机构动向：</span>晋控电力涨停获机构+北向+游资联手抢筹；京东方A跌停仍获机构净买入4.47亿</div>
+  </div>
+</div>
+
+<!-- 总结 -->
+<div class="card">
+  <div class="card-title">📝 一句话总结</div>
+  <div class="insight">
+    <strong>风格极致切换。</strong> 5月最后一个交易日，半导体、AI算力等前期强势板块遭天量资金出逃（电子板块净流出618亿），电力、白酒、零售逆势大涨。北向资金并未完全抛弃科技，而是从高位算力切向中游制造。短期防御型板块仍有催化，6月市场将进入"预期驱动"向"盈利驱动"切换的关键期。
+  </div>
+  <div class="insight" style="border-left-color:#e94560; background:#fff5f5;">
+    <strong>📌 5月收官小结：</strong> 创业板指月涨+9.81%创历史新高 · 科创50月涨+11.47%创历史新高 · 通信+20.40%夺得月度板块冠军 · 5500余只个股中超57%年内下跌，极致分化
+  </div>
+</div>
+
+<footer>
+  数据来源：东方财富、证券时报、新华财经、同花顺 · 以上内容仅供参考，不构成投资建议<br>
+  生成时间：2026年5月31日 · 数据截至 2026-05-29 收盘
+</footer>
+
+</div>
+</body>
+</html>
